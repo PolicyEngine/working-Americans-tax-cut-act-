@@ -56,7 +56,6 @@ def build_household_situation(
                     "max": max_earnings,
                     "count": min(4_001, max(501, max_earnings // 500)),
                     "period": year,
-                    "target": "tax_unit",
                 }
             ]
         ]

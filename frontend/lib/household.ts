@@ -47,7 +47,6 @@ export function buildHouseholdSituation(params: HouseholdRequest): Record<string
         max: axisMax,
         count: Math.min(4001, Math.max(501, Math.floor(axisMax / 500))),
         period: yearStr,
-        target: "tax_unit",
       },
     ],
   ];
